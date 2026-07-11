@@ -1,45 +1,93 @@
-# Hi 👋, I'm Moinuddin Shaik
+<h1 align="center">
+  Hi 👋, I'm <b>Moinuddin Shaik</b>
+</h1>
 
-## QA Automation Engineer | Selenium | Java | TestNG | API Testing
+<h3 align="center">
+🚀 QA Automation Engineer | Selenium | Java | Playwright | API Testing | CI/CD | TestNG
+</h3>
 
-Experienced QA Automation Engineer with 3+ years of experience in Manual and Automation Testing. Skilled in designing automation frameworks, executing functional and regression testing, API testing, CI/CD integration, and defect management.
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=QA+Automation+Engineer;Selenium+%7C+Java+%7C+Playwright;API+Testing+%7C+Rest+Assured;CI%2FCD+%7C+Jenkins+%7C+GitHub+Actions;Always+Learning+New+Technologies" />
+</p>
 
-### 🔧 Technical Skills
+---
 
-- Automation Testing: Selenium WebDriver, Playwright
-- Programming: Java
-- Test Frameworks: TestNG, Cucumber BDD
-- API Testing: Postman, Rest Assured
-- Build Tools: Maven
-- CI/CD: Jenkins, GitHub Actions
-- Version Control: Git, GitHub
-- Reporting: Allure Reports, Extent Reports
-- Database: SQL
-- Bug Tracking: Jira
+<img align="right" alt="Coding" width="380" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
-### 📂 Projects
+## 👨‍💻 About Me
 
-#### Insurance Policy Management System
-- Functional and Automation Testing
-- Selenium + Java + TestNG
-- Regression and Smoke Testing
-- Defect Tracking using Jira
+* 💼 QA Automation Engineer with **4+ years** of experience.
+* 🔭 Working on **Automation Testing Frameworks**.
+* 🌱 Currently learning **Playwright with JavaScript**.
+* 💬 Ask me about **Java, Selenium, TestNG, Playwright, API Testing, Jenkins, SQL**.
+* 📧 Email: **[moinuddinshaik1224@gmail.com](mailto:moinuddinshaik1224@gmail.com)**
+* 🌐 LinkedIn: **https://www.linkedin.com/in/moinuddin-shaik-56804741b/**
+* 📍 India
 
-#### Loyalty Points Management System
-- Automation Framework Development
-- API Testing
-- End-to-End Testing
+---
 
-### 🌱 Currently Learning
-- Playwright Automation
-- Advanced Jenkins Pipelines
-- Docker & Kubernetes
-- AWS Basics
+## 🚀 Tech Stack
 
-### 📫 Connect With Me
+### Automation Testing
 
-- Email: moinuddinshaik1224@gmail.com
-- LinkedIn: Add your LinkedIn URL here
+<p>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="55"/>
+<img src="https://raw.githubusercontent.com/detain/svg-logos/master/svg/selenium-logo.svg" width="55"/>
+<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="55"/>
+<img src="https://avatars.githubusercontent.com/u/5879127?s=200&v=4" width="55"/>
+<img src="https://cdn.worldvectorlogo.com/logos/cucumber.svg" width="55"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="55"/>
+</p>
 
-### ⚡ Fun Fact
-I enjoy building automation frameworks and improving software quality through efficient testing practices.
+
+
+---
+
+## 📂 Featured Projects
+
+✅ Selenium Java TestNG Framework
+
+* Page Object Model (POM)
+* TestNG
+* Maven
+* Allure Reports
+* Jenkins CI/CD
+* Extent Reports
+
+✅ Playwright Automation Framework
+
+* JavaScript
+* Page Object Model
+* API Integration
+* GitHub Actions
+
+✅ API Automation Framework
+
+* Rest Assured
+* TestNG
+* JSON Validation
+* Reporting
+
+---
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Moinuddin07shaik\&show_icons=true\&theme=tokyonight)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Moinuddin07shaik\&layout=compact\&theme=tokyonight)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=Moinuddin07shaik\&theme=tokyonight)
+
+---
+
+## 🤝 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/moinuddin-shaik-56804741b/)
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail)](mailto:moinuddinshaik1224@gmail.com)
+
+---
+
+### ⭐ Thanks for visiting my profile!
+
+**QA Automation Engineer | Selenium | Java | Playwright | API Testing | CI/CD**
